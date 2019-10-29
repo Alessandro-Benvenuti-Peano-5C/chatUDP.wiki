@@ -1,1 +1,1 @@
-Welcome to the chatUDP wiki!
+Per realizzare questo progetto assegnato in classe,per prima cosa mi sono reso conto di non avere abbastanza basi teoriche solide per poterlo eseguire,proprio per 
