@@ -5,3 +5,4 @@ Quando è stata assegnata la realizzazione di questo progetto,sono partito inizi
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Cattura1.PNG)
 
 - Cartelle al suo interno
+![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Cattura2.PNG)
