@@ -7,4 +7,4 @@ Quando è stata assegnata la realizzazione di questo progetto,sono partito inizi
 - Cartelle al suo interno
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Cattura2.PNG)
 
-I
+Per una maggiore comodità,ordine logico e cronologico e per rendere più comprensibile la descrizione del lavoro da me eseguito ho suddiviso il lavoro Il compito del rimo Step del progetto era quello di essere in grado di 
