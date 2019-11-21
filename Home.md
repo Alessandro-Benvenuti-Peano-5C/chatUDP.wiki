@@ -9,4 +9,5 @@ Quando è stata assegnata la realizzazione di questo progetto,sono partito inizi
 
 Per una maggiore comodità,per avere inoltre un ordine logico e cronologico e per rendere più comprensibile la descrizione del lavoro da me eseguito ho suddiviso il lavoro in più fasi definite " Step " e ho fornito per ognuna di esse un'accurata documentazione del codice opportunamente modificato in base alle richieste ricevute.
 
-L'obiettivo del Primo Step del progetto era quello di essere in grado di 
+L'obiettivo del Primo Step(1) del progetto era quello di modificare in modo opportuno l'esercitazione eseguita in precedenza,ovvero "ServerEcho" e renderla una chat dall'aspetto di base molto semplice ma con determinate caratteristiche fondamentali per l'adeguato funzionamento,il Client doveva quindi essere in grado di connettersi al Server e rimanere in ascolto,con la possibilità di poter ricevere messaggi da qualche altro utente in qualsiasi momento. Il Server doveva quindi essere in grado di inoltrare un messaggio ricevuto da un utente(client) a tutti gli utenti connessi alla Chat Client.
+
