@@ -9,4 +9,4 @@ Quando è stata assegnata la realizzazione di questo progetto,sono partito inizi
 
 Per una maggiore comodità,per avere inoltre un ordine logico e cronologico e per rendere più comprensibile la descrizione del lavoro da me eseguito ho suddiviso il lavoro in più fasi definite " Step " e ho fornito per ognuna di esse un'accurata documentazione del codice opportunamente modificato in base alle richieste ricevute.
 
-Il compito del Primo Step del progetto era quello di essere in grado di 
+L'obiettivo del Primo Step del progetto era quello di essere in grado di 
