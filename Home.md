@@ -4,6 +4,7 @@ Quando è stata assegnata la realizzazione di questo progetto,sono partito inizi
 Come primo passo,secondo me fondamentale per una corretta esecuzione del lavoro,mi sono preoccupato di rivedere tutti gli appunti teorici spiegati e presi a lezione e ne ho studiati i concetti che ho deciso di inserire nelle righe sottostanti:
 
 -L'argomento spiegato in classe più volte,con lo scopo di farlo riuscire a comprendere al meglio a noi studenti è stato quello sulla teoria dei Socket;esso viene utilizzato per la realizzazione di una qualsiasi comunicazione UDP instaurata tra un Server e un Client per consentire l'invio e la ricezione di dati tra due o più Host comunicanti. Quando si parla di Socket,si fa riferimento ad un canale di comunicazione composto ai propri estremi da un indirizzo di porta(Port Address) e da un indirizzo Ip(IP address).  
+![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/sockets.gif)
 
 SERVER
 Come abbiamo già detto il Server rimane sempre in ascolto e ha bisogno di un solo thread (necessario per la connessione). La riga di codice utilizzata per far partire il thread è: thread.start(); ma dobbiamo ricordarci che il metodo associato nel thread è public void run().
