@@ -33,3 +33,5 @@ Per una maggiore comodità,per avere inoltre un ordine logico e cronologico e pe
 1) L'obiettivo del Primo Step(1) del progetto era quello di modificare in modo opportuno l'esercitazione eseguita in precedenza,ovvero "ServerEcho" e renderla una chat dall'aspetto di base molto semplice ma con determinate caratteristiche fondamentali per l'adeguato funzionamento,il Client doveva quindi essere in grado di connettersi al Server e rimanere in ascolto,con la possibilità di poter ricevere messaggi da qualche altro utente in qualsiasi momento. Il Server doveva quindi essere in grado di inoltrare un messaggio ricevuto da un utente(Client) a tutti gli utenti connessi alla Chat Client. Infine per poter verificare l'efficienza del lavoro eseguito,mi sono preoccupato di creare 5 coppie di Server-Client e verificarne la comunicazione tra loro attraverso l'invio e la ricezione di messaggi mediante la chat.
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/5.PNG)
+
+![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/verifica1.PNG)
