@@ -35,3 +35,6 @@ Per una maggiore comodità,per avere inoltre un ordine logico e cronologico e pe
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/5.PNG)
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/verifica1.PNG)
+
+2) L'obiettivo del Secondo Step(2) del progetto era quello di modificare in modo opportuno il codice Java(Client) dell'esercitazione eseguita per far si che durante l'esecuzione del Client e del Server venisse richiesto di inserire il nome utente del mittente del messaggio in modo tale da poter inviare un messaggio all'interno della chat con riferimento al suo nome.
+ 
