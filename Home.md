@@ -56,5 +56,5 @@ Questo è invece il test della modifica apportata al codice attraverso l'aggiunt
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Gui2.PNG)
 
-
+4) L'obiettivo del Quarto Step(4) del  progetto era quello di 
  
