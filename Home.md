@@ -56,5 +56,7 @@ Questo è invece il test della modifica apportata al codice attraverso l'aggiunt
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Gui2.PNG)
 
-4) L'obiettivo del Quarto Step(4) del  progetto era quello di 
+4) L'obiettivo del Quarto Step(4) del  progetto era quello 
+Modificare il Server per inviare gli utlimi 10 messaggi della CHAT e quindi la lista degli utenti collegati alla chat quando un nuovo utente si collega per la prima volta
+
  
