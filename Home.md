@@ -43,6 +43,8 @@ Quella riportata qui sotto è la modifica del codice eseguita sulla classe " Sen
 
 Questo è invece il test della modifica apportata al codice:
 
+![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/utente.PNG)
+
 
 
 
