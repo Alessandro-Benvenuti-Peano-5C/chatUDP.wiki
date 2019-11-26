@@ -39,6 +39,12 @@ Per una maggiore comodità,per avere inoltre un ordine logico e cronologico e pe
 2) L'obiettivo del Secondo Step(2) del progetto era quello di modificare in modo opportuno il codice Java(Client,SendUserInputToServer) dell'esercitazione eseguita per far si che durante l'esecuzione del Client e del Server venisse richiesto di inserire il nome utente del mittente del messaggio in modo tale da poter inviare un messaggio all'interno della chat consentendo di poter fare riferimento al suo nome.
 Quella riportata qui sotto è la modifica del codice eseguita sulla classe " SendUserInputToServer.java " del Client:
 
+![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/utenteCode.PNG)
+
+Questo è invece il test della modifica apportata al codice:
+
+
+
 
 3) L'obiettivo del Terzo Step(3) del  progetto era quello di rendere più facile l'iterazione tra il codice e l'utente,proprio per questo,è stata creata un'interfaccia grafica attraverso l'utilizzo di un JFrame.
 
