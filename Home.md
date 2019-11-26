@@ -46,9 +46,6 @@ Questo è invece il test della modifica apportata al codice:
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/utente.PNG)
 
-
-
-
 3) L'obiettivo del Terzo Step(3) del  progetto era quello di rendere più facile l'iterazione tra il codice e l'utente,proprio per questo,è stata creata ed inserita un'interfaccia grafica utilizzando le potenzialità di Java all'interno del Client. Mi sono servito dell'utilizzo della classe JFrame,che mi ha consentito di poter svolgere la progettazione in modo più efficace e allo stesso tempo semplice,soprattutto attraverso uno stile di creazione  dell'interfaccia da me stabilito. L'interfaccia,strutturata similmente ad una vera e propria chat di Whatsapp,consente all'utente che la utilizza di poter inserire il proprio Username,scrivere una parte di testo nell'apposito campo e di poterla inoltrare al Server,che dopo averla ricevuta,si occuperà di stamparla a video. 
 
 Queste sono le funzionalità messe a disposizione dalla classe JFrame per la progettazione di un' Interfaccia Grafica:
