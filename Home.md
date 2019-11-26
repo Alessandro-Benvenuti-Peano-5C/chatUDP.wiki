@@ -49,6 +49,6 @@ Questo è invece il test della modifica apportata al codice:
 
 
 
-3) L'obiettivo del Terzo Step(3) del  progetto era quello di rendere più facile l'iterazione tra il codice e l'utente,proprio per questo,è stata creata un'interfaccia grafica attraverso l'utilizzo di un JFrame.
+3) L'obiettivo del Terzo Step(3) del  progetto era quello di rendere più facile l'iterazione tra il codice e l'utente,proprio per questo,è stata creata ed inserita un'interfaccia grafica all'interno del Client. L'interfaccia,strutturata similmente ad una vera e propria chat di Whatsapp,consente all'utente che la utilizza di poter inserire il proprio Username,scrivere una parte di testo nell'apposito campo e di poterla inoltrare al Server,che dopo averla ricevuta,si occuperà di stamparla a video. 
 
  
