@@ -55,6 +55,7 @@ Queste sono le funzionalità messe a disposizione dalla classe JFrame per la pro
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Gui.PNG)
 
+![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Gui2.PNG)
 
 
  
