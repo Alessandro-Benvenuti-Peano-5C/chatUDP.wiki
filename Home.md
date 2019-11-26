@@ -36,7 +36,7 @@ Per una maggiore comodità,per avere inoltre un ordine logico e cronologico e pe
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/verifica1.PNG)
 
-2) L'obiettivo del Secondo Step(2) del progetto era quello di modificare in modo opportuno il codice Java(Client,SendUserInputToServer) dell'esercitazione eseguita per far si che durante l'esecuzione del Client e del Server venisse richiesto di inserire il nome utente del mittente del messaggio in modo tale da poter inviare un messaggio all'interno della chat consentendo di poter fare riferimento al suo nome.
+2) L'obiettivo del Secondo Step(2) del progetto era quello di modificare in modo opportuno il codice Java(Client,SendUserInputToServer.java) dell'esercitazione eseguita per far si che durante l'esecuzione del Client e del Server venisse richiesto di inserire il nome utente del mittente del messaggio in modo tale da poter inviare un messaggio all'interno della chat consentendo di poter fare riferimento al suo nome.
 
 Quella riportata qui sotto è la modifica del codice eseguita sulla classe " SendUserInputToServer.java " del Client:
 
@@ -56,7 +56,3 @@ Questo è invece il test della modifica apportata al codice attraverso l'aggiunt
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Gui2.PNG)
 
-4) L'obiettivo del Quarto Step(4) del  progetto era quello 
-Modificare il Server per inviare gli utlimi 10 messaggi della CHAT e quindi la lista degli utenti collegati alla chat quando un nuovo utente si collega per la prima volta
-
- 
