@@ -62,5 +62,7 @@ Questo è invece il test della modifica apportata al codice attraverso l'aggiunt
 
 -Se ci sono 10 o più messaggi all'interno della Chat ed un Client fa richiesta al Server per poter entrare a far parte di essa,il Server si occuperà di mostrare al nuovo utente gli ultimi 10 messaggi mandati in ordine cronologico all'interno della Chat con i relativi Username dei mittenti(scartando quindi i messaggi in eccesso dalla coda della lista).  
 
+![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Fine1.PNG)
+
 
 
