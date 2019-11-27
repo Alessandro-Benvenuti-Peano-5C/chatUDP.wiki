@@ -56,7 +56,9 @@ Questo è invece il test della modifica apportata al codice attraverso l'aggiunt
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Gui2.PNG)
 
-4) L'obiettivo del Quarto Step(4) del  progetto era quello di apportare una modifica al Server(UDPEcho.java) per consentirgli di inviare ad un nuovo utente appena entrato a far parte della chat gli ultimi 10 messaggi mandati da uno o più utenti e di consentirgli inoltre di prendere visione dei loro Username. Per far si che il codice eseguisse queste operazioni,mi sono fornito dell'utilizzo di una LinkedList,dove tramite un contatore(for) e delle operazioni di controllo(if-else),mi sono accertato del reale funzionamento del progetto. Per rendere più chiari il funzionamento di queste operazioni di controllo e di conteggio,ho preparato uno schema condizionale :  
+4) L'obiettivo del Quarto Step(4) del  progetto era quello di apportare una modifica al Server(UDPEcho.java) per consentirgli di inviare ad un nuovo utente appena entrato a far parte della chat gli ultimi 10 messaggi mandati da uno o più utenti e di consentirgli inoltre di prendere visione dei loro Username. Per far si che il codice eseguisse queste operazioni,mi sono fornito dell'utilizzo di una LinkedList,dove tramite un contatore(for) e delle operazioni di controllo(if-else),mi sono accertato del reale funzionamento del progetto. 
+-Se ci sono 10 o meno messaggi all'interno della Chat ed un Client fa richiesta al Server per poter entrare a far parte di essa,il Server si occuperà di mostrare al nuovo utente gli ultimi 10(o <10) messaggi con i relativi Username dei mittenti.
+-Se ci sono 10 o più messaggi all'interno della Chat ed un Client fa richiesta al Server per poter entrare a far parte di essa,il Server si occuperà di mostrare al nuovo utente gli ultimi 10 messaggi mandati in ordine cronologico all'interno della Chat con i relativi Username dei mittenti(scartando quindi i messaggi in eccesso dalla coda della lista).  
 
 
 
