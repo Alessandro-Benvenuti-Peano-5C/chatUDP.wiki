@@ -64,5 +64,7 @@ Questo è invece il test della modifica apportata al codice attraverso l'aggiunt
 
 ![](https://github.com/Alessandro-Benvenuti-Peano-5C/chatUDP/blob/master/Fine1.PNG)
 
+Ho eseguito l'ultimo Test di questa esercitazione,ho riscontrato un risultato decisamente positivo e tutto funziona a dovere. Mi da sollievo essere riuscito a completare questo progetto,mi rende ancora più sereno e sicuro di me il fatto che ci sia stata una collaborazione tra me e i miei compagni nell'aiutarci a vicenda,nel poter comprendere al meglio gli argomenti che devo dire non sono stati cosi tanto scontati e banali e nel poter riuscire a giungere tutti insieme ad un obbiettivo comune!
+
 
 
